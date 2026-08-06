@@ -64,12 +64,3 @@ Learning by rebuilding the thing underneath the framework.
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
 ![gRPC](https://img.shields.io/badge/gRPC-4285F4?style=flat&logo=googlecloud&logoColor=white)
-
-### 📊 Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=prashant-kiit&show_icons=true&count_private=true&hide_border=true&theme=default" alt="Prashant's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prashant-kiit&layout=compact&hide_border=true&theme=default" alt="Top languages" />
-</p>
-
-<p align="center"><sub>Stats include private repos — badges won't match public repo counts exactly.</sub></p>
