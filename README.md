@@ -26,15 +26,12 @@ Learning by rebuilding the thing underneath the framework.
 |---|---|
 | [ai-db-agent](https://github.com/prashant-kiit/ai-db-agent) | A natural-language database assistant using OpenAI + the Model Context Protocol — query a MySQL database in plain English via a ReAct-style agent loop. |
 | [weather-app-ai-agent](https://github.com/prashant-kiit/weather-app-ai-agent) | An AI agent (Go) that answers weather queries. |
-| [pii-redaction-ai](https://github.com/prashant-kiit/pii-redaction-ai) | AI-assisted detection and redaction of PII from text. |
 | [content-moderation-app](https://github.com/prashant-kiit/content-moderation-app) | An AI-backed content moderation service (Python). |
 
 ### ☁️ Infra, cloud & security
 
 | Project | What it is |
 |---|---|
-| [proactive-ecs-autoscaler](https://github.com/prashant-kiit/proactive-ecs-autoscaler) | Proactively scales ECS EC2 cluster capacity based on task occupancy, with mutex-locked Lambda scaling logic and CloudWatch alarm tooling. |
-| [mongo-dbmigration-stack](https://github.com/prashant-kiit/mongo-dbmigration-stack) | An AWS CDK stack for migrating MongoDB data to Amazon DocumentDB Elastic Clusters, with automated provisioning and a regression suite verifying migration integrity. |
 | [syook-encryption-application-gitops](https://github.com/prashant-kiit/syook-encryption-application-gitops) | GitOps deployment for an encryption application — Terraform + Docker Compose + GitHub Actions CD to EC2. |
 | [diffie-hellman-algorithm](https://github.com/prashant-kiit/diffie-hellman-algorithm) | A full-stack Diffie-Hellman key exchange demo — client and server derive a shared secret at login, ratchet it with SHA-256 per request, and AES-encrypt payloads in transit. |
 
@@ -44,7 +41,6 @@ Learning by rebuilding the thing underneath the framework.
 |---|---|
 | [Betting_App](https://github.com/prashant-kiit/Betting_App) | A sports betting app — React frontend with a dual Express/MongoDB backend for match management, wallet-based bets, and automated payouts, secured with Auth0. |
 | [Payce-Payroll-App-Clone](https://github.com/prashant-kiit/Payce-Payroll-App-Clone) | A payroll management app (React + Node/Express/MongoDB) for employees, attendance, and pay drives, with automated payslip PDFs and Twilio SMS. |
-| [unified-qual-stack](https://github.com/prashant-kiit/unified-qual-stack) | A unified qualitative-research platform (Go + Chi API, Next.js frontend) serving multiple brands from a single codebase — recruiting, scheduling, surveys, and payments. |
 | [client-side-recording](https://github.com/prashant-kiit/client-side-recording) | A headless-browser screen recorder — Puppeteer drives a React UI and streams CDP screencast frames through FFmpeg to produce MP4s. |
 
 ---
